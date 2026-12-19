@@ -1,6 +1,6 @@
 # <img src="https://github.com/user-attachments/assets/4f01ef6e-3c1e-4201-83db-fac4b383a3b0" alt="durin" width="33%">
 
-> ETH Cali's fork of [NameStone's Durin](https://github.com/namestone/durin), used to deploy the `ethcali.eth` subname registry and registrar on Base. The [ETH Cali wallet](https://github.com/ETHcali/wallet_ethcali) uses the deployed addresses below.
+> ETH Cali's fork of [Durin](https://github.com/ensdomains/durin) (built by NameStone, now under ENS), used to deploy the `ethcali.eth` subname registry and registrar on Base. The [ETH Cali wallet](https://github.com/ETHcali/wallet_ethcali) uses the deployed addresses below.
 
 ## Key Contracts and Addresses
 
